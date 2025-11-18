@@ -64,3 +64,6 @@ This lab represents the same kind of work I’ve done in real environments:
 - Deploying and supporting AD, DNS, and DHCP.
 - Automating provisioning and configuration with PowerShell.
 - Applying security baselines via Group Policy.
+
+## Author
+## Eyouel Melaku ## 
